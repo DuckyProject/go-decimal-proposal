@@ -62,3 +62,7 @@ fit for compatibility, performance, and API stability.
 - [Prior art](docs/prior-art.md)
 - [Rejected ideas](docs/rejected-ideas.md)
 
+## License
+
+This repository uses a BSD-style license, matching the style used by the Go
+project. See [LICENSE](LICENSE).
